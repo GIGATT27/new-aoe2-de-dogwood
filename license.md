@@ -201,4 +201,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Age of Empires II: Definitive Edition · Updated 2026-12-05 · Shared under the MIT License*
+*Age of Empires II: Definitive Edition · Updated 2026-12-06 · Shared under the MIT License*
